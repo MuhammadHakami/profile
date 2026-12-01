@@ -12,7 +12,11 @@ const Education = ({ data }) => {
                             {edu.date && <span className="card-date d-block mb-3">{edu.date}</span>}
                             <ul className="pl-3 text-secondary small">
                                 {edu.details.map((detail, i) => (
-                                    <li key={i}>{detail}</li>
+                                    <li key={i}>
+                                        {detail.url
+                                            ? <a href={detail.url} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>{detail.text} ↗</a>
+                                            : detail}
+                                    </li>
                                 ))}
                             </ul>
                         </div>

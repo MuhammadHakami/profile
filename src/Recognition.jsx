@@ -1,8 +1,9 @@
 import React from 'react';
 
-const ExternalLink = ({ href, children }) => (
-    <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>
-);
+// ponytail: entries without a public page (filed patent, paper under review) render as plain text
+const ExternalLink = ({ href, children }) => (href
+    ? <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>
+    : children);
 
 const Recognition = ({ publications, awards, patents }) => (
     <div className="row">
