@@ -9,7 +9,7 @@ const Education = ({ data }) => {
                         <div className="card-body">
                             <h5 className="text-secondary">{edu.institution}</h5>
                             <h6 className="text-accent mb-2">{edu.degree}</h6>
-                            <span className="card-date d-block mb-3">{edu.date}</span>
+                            {edu.date && <span className="card-date d-block mb-3">{edu.date}</span>}
                             <ul className="pl-3 text-secondary small">
                                 {edu.details.map((detail, i) => (
                                     <li key={i}>{detail}</li>

@@ -6,7 +6,8 @@ import Education from './Education';
 import Skills from './Skills';
 import BackgroundSymbols from './BackgroundSymbols';
 import ContactView from './ContactView';
-import { profileData, skillsData, experienceData, projectsData, educationData } from './data';
+import Recognition from './Recognition';
+import { profileData, skillsData, experienceData, projectsData, educationData, publicationsData, awardsData, patentsData } from './data';
 
 const Marquee = () => (
   <div style={{
@@ -76,6 +77,7 @@ function App() {
         <a href="/" className="logo">MH_PORTFOLIO</a>
         <div className="nav-links d-none d-md-block">
           <a href="#work">Work</a>
+          <a href="#recognition">Awards</a>
           <a href="#about">About</a>
           <a href="#contact" onClick={toggleContact}>Contact</a>
         </div>
@@ -85,12 +87,12 @@ function App() {
 
       {/* Hero Section */}
       <header className="hero-container">
-        <span className="hero-meta">EST. 2019 — RIYADH, KSA</span>
+        <span className="hero-meta">EST. 2019 · RIYADH, KSA</span>
         <h1>Muhammad<br />Hakami</h1>
         <div style={{ marginTop: '2rem', maxWidth: '600px' }}>
           <p className="lead">
             {profileData.title}. Specialist in <strong>Generative AI</strong>, <strong>Multi-Agent Systems</strong>, and <strong>Digital Twins</strong>.
-            Architecting the future of Saudi Smart Cities.
+            Building AI for Saudi smart cities, logistics and energy.
           </p>
         </div>
         <div className="mt-5">
@@ -121,13 +123,15 @@ function App() {
                     />
                   </div>
                 )}
-                <div className="d-md-none mb-3">
-                  <span className="project-tech" style={{ margin: 0, background: 'var(--ink-color)', color: 'var(--accent-color)' }}>{project.date}</span>
-                </div>
+                {project.date && (
+                  <div className="d-md-none mb-3">
+                    <span className="project-tech" style={{ margin: 0, background: 'var(--ink-color)', color: 'var(--accent-color)' }}>{project.date}</span>
+                  </div>
+                )}
               </div>
               <div className="col-md-7">
                 <div className="d-none d-md-flex align-items-center mb-2">
-                  <span className="project-tech" style={{ margin: 0, marginRight: '1rem', background: 'var(--ink-color)', color: 'var(--accent-color)' }}>{project.date}</span>
+                  {project.date && <span className="project-tech" style={{ margin: 0, marginRight: '1rem', background: 'var(--ink-color)', color: 'var(--accent-color)' }}>{project.date}</span>}
                   <h3 className="project-title my-0" style={{ fontSize: '1.8rem' }}>{project.title}</h3>
                 </div>
                 <h3 className="project-title d-md-none mb-3" style={{ fontSize: '1.5rem' }}>{project.title}</h3>
@@ -163,17 +167,25 @@ function App() {
 
       <div className="full-width" style={{ borderBottom: '1px solid var(--ink-color)' }}></div>
 
+      {/* Publications, Awards & Patents */}
+      <section id="recognition" className="main-col" style={{ paddingTop: '6rem', paddingBottom: '6rem' }}>
+        <h2>02 / Publications, Awards &amp; Patents</h2>
+        <Recognition publications={publicationsData} awards={awardsData} patents={patentsData} />
+      </section>
+
+      <div className="full-width" style={{ borderBottom: '1px solid var(--ink-color)' }}></div>
+
       {/* Experience Section */}
       <section id="about" className="main-col" style={{ paddingTop: '6rem', paddingBottom: '6rem' }}>
         <div className="row">
           <div className="col-lg-6">
-            <h2>02 / Experience</h2>
+            <h2>03 / Experience</h2>
             <div className="pr-lg-5">
               <Experience data={experienceData} />
             </div>
           </div>
           <div className="col-lg-6 mt-5 mt-lg-0">
-            <h2>03 / Education</h2>
+            <h2>04 / Education</h2>
             <Education data={educationData} />
           </div>
         </div>
@@ -183,13 +195,13 @@ function App() {
 
       {/* Skills Section */}
       <section className="main-col" style={{ paddingTop: '6rem', paddingBottom: '6rem' }}>
-        <h2>04 / Technical Stack</h2>
+        <h2>05 / Technical Stack</h2>
         <Skills data={skillsData} />
       </section>
 
       {/* Footer */}
       <footer id="contact" className="footer-section text-center">
-        <h2 style={{ borderBottom: 'none', justifyContent: 'center', fontSize: '3rem' }}>LET'S BUILD THE FUTURE</h2>
+        <h2 style={{ borderBottom: 'none', justifyContent: 'center', fontSize: '3rem' }}>LET'S WORK TOGETHER</h2>
         <div className="mt-4">
           <button
             onClick={toggleContact}
