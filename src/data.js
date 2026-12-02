@@ -169,6 +169,13 @@ export const projectsData = [
         image: "qest_scaling.jpg"
     },
     {
+        title: "Hajj and Umrah AI Glasses Assistant (Agentic Automation)",
+        description: "An assistant on AI glasses that does the pilgrim's errands from start to finish. The pilgrim speaks in Arabic or English; a full-duplex speech model answers while an agent runs real phone apps (Google Maps, Almosafer, food delivery) by reading the screen, tapping and typing, then lists the options on the glasses and waits for the pilgrim to choose. Nothing is ordered or booked without a yes. Built into the whole Hajj and Umrah journey on a Makkah digital twin: directions to each rite, Tawaf and Sa'i round and step counts, the dua for each place with its Sunnah source, prayer halts and crowd warnings, from Mina and Arafat to the Jamarat and the farewell Tawaf. Passed 228 of 228 end-to-end scenarios on real Rokid glasses and 22 of 22 Hajj and Umrah journey scenarios. The image shows Sa'i: the pilgrim asks for iftar for the family, the phone agent (left) searches Google Maps and the glasses keep counting.",
+        date: "2026",
+        tech: ["Agentic AI", "Phone App Automation", "AI Glasses", "Speech-to-Speech", "Digital Twin"],
+        image: "hajj_glasses.jpg"
+    },
+    {
         title: "SAGE: Agentic Satellite Analytics",
         description: "An LLM agent that runs geospatial AI models over satellite imagery. It counts, detects, segments and runs change detection over any area and drives the map, and passed 27/27 feature and 6/6 agent tests. Calibrated on 426 hand-counted containers, its estimate for the Jeddah container yard (26,954 boxes) matched the operator's own figure of about 27,000. The image shows container detection over a port yard.",
         date: "2026",
