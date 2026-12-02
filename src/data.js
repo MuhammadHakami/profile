@@ -185,6 +185,7 @@ export const projectsData = [
         image: "sage_containers.jpg"
     },
     {
+        id: "airport-twin",
         title: "King Khalid International Airport Live Twin (CLM-8B)",
         description: "A trained 8B controller model (CLM-8B) builds and maintains a live digital twin of the airport: it picks the next build job, calls detection, segmentation and Unreal Engine tools over MCP, and repairs its own output.",
         date: "2026",
@@ -236,6 +237,7 @@ export const projectsData = [
         image: "water_twin.jpg"
     },
     {
+        id: "edge-ai",
         title: "Edge AI for Infrastructure Damage & Visual Pollution",
         description: "Four teacher models (road damage by PCI standard, excavation detection, 68+ visual-distortion elements, asset tracking) distilled into one student model that runs on edge devices and scales to new cities.",
         tech: ["Computer Vision", "Knowledge Distillation", "Edge AI"],
@@ -271,6 +273,7 @@ export const projectsData = [
         link: "https://muhammadhakami.github.io/NeuRihla/"
     },
     {
+        id: "agritech",
         title: "Agritech Hyper-Spectral Sensing",
         description: "Estimates crop needs (water, nutrition, fertilizer) for every 9m² parcel across Saudi Arabia from satellite and drone data, with digital twin simulations for open farms.",
         date: "2025",
@@ -292,6 +295,7 @@ export const projectsData = [
         image: "smart_city_genai.jpg"
     },
     {
+        id: "digital-city",
         title: "Digital Twin Digital City Pipeline",
         description: "HPC pipeline that builds city digital twins from drive-through, satellite and drone data using Gaussian Splatting and Structure from Motion. Built with KACST to keep a Riyadh digital twin updated at regular intervals.",
         date: "2024",
