@@ -169,6 +169,7 @@ export const projectsData = [
         image: "qest_scaling.jpg"
     },
     {
+        id: "hajj-umrah-ai-glasses",
         title: "Hajj, Umrah and Tourism AI Glasses Assistant (Agentic Automation)",
         description: "A seamless, frictionless experience for anyone doing Hajj, Umrah or a trip in Saudi Arabia: they get things done by voice, without stopping to use the phone. The user speaks in Arabic or English; a full-duplex speech model answers while an agent runs real phone apps (Google Maps, Almosafer, food delivery) by reading the screen, tapping and typing, then lists the options on the glasses and waits for the user to choose. Nothing is ordered or booked without a yes. During Hajj and Umrah it guides each rite on a Makkah digital twin: directions, Tawaf and Sa'i round and step counts, the dua for each place with its Sunnah source, prayer halts and crowd warnings, from Mina and Arafat to the Jamarat and the farewell Tawaf. Passed all 250 end-to-end scenarios: 228 pilgrim and tourist errands on real Rokid glasses (hotels, flights, food, prayer times, nearby pharmacies and mosques) and 22 Hajj and Umrah rite scenarios. The image shows Sa'i: the pilgrim asks for iftar for the family, the phone agent (left) searches Google Maps and the glasses keep counting.",
         date: "2026",
@@ -176,6 +177,7 @@ export const projectsData = [
         image: "hajj_glasses.jpg"
     },
     {
+        id: "sage",
         title: "SAGE: Agentic Satellite Analytics",
         description: "An LLM agent that runs geospatial AI models over satellite imagery. It counts, detects, segments and runs change detection over any area and drives the map, and passed 27/27 feature and 6/6 agent tests. Calibrated on 426 hand-counted containers, its estimate for the Jeddah container yard (26,954 boxes) matched the operator's own figure of about 27,000. The image shows container detection over a port yard.",
         date: "2026",
@@ -196,6 +198,7 @@ export const projectsData = [
         image: "moa_swebench.jpg"
     },
     {
+        id: "command-center",
         title: "Logistics AI Command Center",
         description: "Live digital twin for seaport operations that combines CCTV, AIS, remote sensing and sensor data and switches operational modes automatically. A copilot on a self-hosted LLM (vLLM) handles analysis, prioritization, BI, what-if and root-cause questions for operators.",
         tech: ["Agentic AI", "Digital Twin", "Sensor Fusion", "vLLM"],
@@ -209,6 +212,7 @@ export const projectsData = [
         image: "riyadh_buildings.jpg"
     },
     {
+        id: "makkah-energy",
         title: "Solar, Wind and Geothermal Energy Portfolio for Makkah",
         description: "Forecasts beat the Chronos-2 foundation model (17%, 5% and 2.7% lower error) for 300 MWp solar, 270 MW wind and 71 MW geothermal with battery and molten-salt storage, modeling dust soiling and wake losses. A stochastic MILP plans every hour of the year with 16 MW of demand response and a 254.5 MW firm block; molten-salt storage adds $4.7M a year, and quantum optimizers were benchmarked against the MILP. The chart shows Hajj week, hour by hour.",
         date: "2026",
@@ -216,6 +220,7 @@ export const projectsData = [
         image: "energy_portfolio.jpg"
     },
     {
+        id: "hajj-crowd-twin",
         title: "Hajj 1447 Crowd Safety and Operations Twin",
         description: "Hourly crowd forecasts (+1 to +24 h) for 14 holy-site cameras using a time-series foundation model with prayer and ritual covariates, with crowd-density heatmaps so flow plans start before surges. Simulated all 1,707,301 pilgrims through metro, buses and holy sites within 10 minutes of reported timings, and sized Arafat and Mina power loads (464 / 375 MW).",
         date: "2026",
@@ -223,6 +228,7 @@ export const projectsData = [
         image: "hajj_twin.jpg"
     },
     {
+        id: "makkah-water-twin",
         title: "Makkah Water Reclamation Process Twin",
         description: "Process twin of a wastewater reclamation plant (MBR, RO, UV; 5,400 to 18,000 m³/day at Hajj peak) with minute-by-minute forecasts of inflow and 26 quality measures (BOD, COD, pH) driven by prayer times. GPU water chemistry gives pH and calcite saturation (Langelier index) at every stage, checked against PHREEQC, to predict scaling and corrosion; water-hammer analysis sizes surge vessels to keep the mains within PN40/PN25 ratings.",
         date: "2026",
@@ -256,6 +262,7 @@ export const projectsData = [
         image: "port_automation.jpg"
     },
     {
+        id: "agentic-tour-guide",
         title: "Physical AI Agentic Tour Guide",
         description: "Agentic AI system that navigates mobile apps and websites to make purchases and bookings, with speech-to-action control on AR glasses.",
         date: "2025",

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import './App.css';
 // import Projects from './Projects';
 import Experience from './Experience';
@@ -35,6 +35,12 @@ const Marquee = () => (
 
 function App() {
   const [isContactView, setIsContactView] = useState(false);
+
+  // Deep links (e.g. from a CV) to a project: the cards render after the browser's own anchor scroll.
+  useEffect(() => {
+    const el = window.location.hash && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (el) el.scrollIntoView();
+  }, []);
 
   const toggleContact = (e) => {
     if (e) e.preventDefault();
@@ -110,7 +116,7 @@ function App() {
         </div>
 
         {projectsData.map((project, index) => (
-          <div key={index} className="project-item">
+          <div key={index} id={project.id} className="project-item">
             <div className="row align-items-center">
               <div className="col-md-5">
                 {project.image && (
